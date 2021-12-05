@@ -7,3 +7,5 @@ _El proyecto cumple con la función de dar de alta a Pacientes, Médicos y crear
 
 * Para la codificación de este proyecto se emplearon herramientas de creación de listas y arreglos, creación y lectura de archivos, manejo de excepciones, scanner e inputs de información que sea ingresada por el usuario. Las clases establecidas mantenían una relación con las variables creadas dentro de sí mismas para poder ser ejecutadas desde la rama principal del proyecto.
 * La información que sea almacenada en la lista de cada proceso mantendrá un formato Jason dentro de su impresión en un documento de texto.
+
+![DIAGRAMA FLUJO](C:\Users\annip\Pictures\EVIDENCIA FINAL)
