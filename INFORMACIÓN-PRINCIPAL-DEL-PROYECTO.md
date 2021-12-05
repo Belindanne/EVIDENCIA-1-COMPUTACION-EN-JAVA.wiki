@@ -12,3 +12,11 @@ _El proyecto cumple con la función de dar de alta a Pacientes, Médicos y crear
 
 ***
 ![DIAGRAMA FLUJO](![diagrama de flujo evidencia](https://user-images.githubusercontent.com/91292743/144768901-cc3d9733-7270-49b4-9d31-855f8cdd02e9.png))*
+
+**INTERPRETACIÓN DE CLASES**
+
+***
+**Clase MAIN: Clase principal del programa en donde se establecen los métodos necesarios para crear pacientes, medicos y citas implementando las variables designadas en sus respectivas clases.**
+
+MÉTODOS DE LA CLASE:
+* 
